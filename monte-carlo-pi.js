@@ -13,20 +13,13 @@ function estimatePi(samples = 100000) {
 	return 4 * insideCircle / samples;
 }
 
-const readline = require("node:readline");
+// Example 1: Estimate pi with the default number of samples.
+console.log(`Estimate with defaults: ${estimatePi()}`);
 
-const prompt = readline.createInterface({
-	input: process.stdin,
-	output: process.stdout,
-});
+// Example 2: Use 10,000 samples.
+console.log(`Estimate with 10,000 samples: ${estimatePi(10000)}`);
 
-prompt.question("Enter the number of samples: ", (answer) => {
-	try {
-		console.log(estimatePi(Number(answer)));
-	} catch (error) {
-		console.error(error.message);
-		process.exitCode = 1;
-	} finally {
-		prompt.close();
-	}
-});
+// Example 3: Use 1 million samples for a potentially more accurate estimate.
+console.log(`Estimate with 1,000,000 samples: ${estimatePi(1000000)}`);
+
+console.log(Math.PI); // Display the actual value of pi for comparison
