@@ -10,7 +10,9 @@ function estimatePi(samples = 100000) {
 		if (x * x + y * y <= 1) insideCircle++;
 	}
 
-	return 4 * insideCircle / samples;
+	const estimate = 4 * insideCircle / samples;
+	console.log("Estimation error:", Math.abs(Math.PI - estimate));
+	return estimate;
 }
 
 const readline = require("node:readline");
