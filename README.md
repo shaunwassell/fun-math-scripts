@@ -19,6 +19,8 @@ This project includes demos/code for the following:
 1. Prime Number Checker
 1. Square Root Calculator (using Newton's method)
 1. A Sierpinski Simulator
+1. Monte Carlo Simulation Of Pi
+1. Euclidean Algorithm For The Greatest Common Denominator (GCD)
 
 ### Using Codespaces
 
